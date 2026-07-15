@@ -37,9 +37,9 @@
 **WHY**：任何工具都不是"绝对安全"的。威胁建模（Threat Modeling）是解放技术的第一步——先明确"对手是谁、能力多大、我能承受什么风险"，再选技术。没有威胁建模，工具选择等于盲选。
 
 - **[EFF Surveillance Self-Defense (SSD)](https://ssd.eff.org)** — 电子前沿基金会监控自守指南，多语言。最贴近活动人士场景的威胁建模入门。
-  - 仓库/官网：https://ssd.eff.org · 路线图第六节引用
+  - 仓库/官网：https://ssd.eff.org ·
 - **[Tactical Tech Holistic Security](https://tacticaltech.org)** / **[Security in a Box](https://securityinabox.org)** — Front Line Defenders 出品的整体安全手册，覆盖数字/物理/心理三层。
-  - 仓库/官网：https://securityinabox.org · 路线图配套
+  - 仓库/官网：https://securityinabox.org
 - **[Access Now Digital Security Helpline](https://www.accessnow.org/help/)** — 全球 24/7 数字安全应急响应。危机发生时先联系他们，比自行 Google 更可靠。
   - 仓库/官网：https://www.accessnow.org/help/
 
@@ -53,7 +53,7 @@
 
 **WHY**：机密性、完整性、真实性与不可抵赖性是所有安全通信的数学根基。不理解"加密保护内容、不保护元数据"，就会误以为用了 Signal 就万事大吉。
 
-- **[Serious Cryptography](https://nostarch.com/seriouscrypto)** — Jean-Philippe Aumasson 著，业界公认最佳密码学入门书。从 AES 到后量子都有覆盖。 · 路线图 §A1
+- **[Serious Cryptography](https://nostarch.com/seriouscrypto)** — Jean-Philippe Aumasson 著，业界公认最佳密码学入门书。从 AES 到后量子都有覆盖。
 - **[CryptoHack.io](https://cryptohack.org)** — 互动式密码学练习平台，边做题边学，比只读书记得牢。
 - **[age 加密工具](https://github.com/FiloSottile/age)** — modern alternative to GPG 的极简文件加密工具。学完原理后第一时间上手实践。
 
@@ -129,11 +129,11 @@
 
 **WHY**：在深度审查下"发布长文 + 让读者打到钱"是解放技术最经典的使用场景。Stripe/Patreon 可被冻结，传统媒体可被关停——你需要"没有总开关"的发布层。Nostr 用密钥对即身份 + 中继去中心化，IPFS 用内容哈希即地址，SecureDrop 让爆料者匿名，OnionShare 让任意文件变成 .onion 链接。
 
-- **[nostr-protocol/nips](https://github.com/nostr-protocol/nips)** — Nostr 实现可能性（NIP）标准规范，密钥对即身份的去中心化事件协议。 · 路线图 §B4
-- **[ipfs/kubo](https://github.com/ipfs/kubo)** — IPFS 协议的 Go 参考实现（原 go-ipfs），内容寻址抗审查存储。 · 路线图 §B6
-- **[freedomofpress/securedrop](https://github.com/freedomofpress/securedrop)** — 新闻机构匿名爆料系统，60+ 主流媒体部署。 · 路线图 §B7
-- **[onionshare/onionshare](https://github.com/onionshare/onionshare)** — 把任意文件分享成 .onion 链接的工具，无需公网 IP。 · 路线图 §B7
-- **[Lightning Zaps (NIP-57)](https://github.com/nostr-protocol/nips/blob/master/57.md)** — Nostr 中的闪电网络打赏事件，打赏直达作者钱包无中间方。 · 路线图 §B5
+- **[nostr-protocol/nips](https://github.com/nostr-protocol/nips)** — Nostr 实现可能性（NIP）标准规范，密钥对即身份的去中心化事件协议。
+- **[ipfs/kubo](https://github.com/ipfs/kubo)** — IPFS 协议的 Go 参考实现（原 go-ipfs），内容寻址抗审查存储。
+- **[freedomofpress/securedrop](https://github.com/freedomofpress/securedrop)** — 新闻机构匿名爆料系统，60+ 主流媒体部署。
+- **[onionshare/onionshare](https://github.com/onionshare/onionshare)** — 把任意文件分享成 .onion 链接的工具，无需公网 IP。
+- **[Lightning Zaps (NIP-57)](https://github.com/nostr-protocol/nips/blob/master/57.md)** — Nostr 中的闪电网络打赏事件，打赏直达作者钱包无中间方。
 
 ---
 
