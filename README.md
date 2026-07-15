@@ -47,7 +47,7 @@
 
 ## 🧱 基础知识地基 (Foundations)
 
-**WHY**：所有后续的高级工具（Tor、Signal、Meshtastic、ZK 投票）都建立在这一层之上。不懂 TLS 握手就无法理解 VLESS+Reality；不懂 Ed25519 就无法理解 Nostr 身份。这是"先打地基、再起高楼"的一层。对应路线图 Track A。
+**WHY**：所有后续的高级工具（Tor、Signal、Meshtastic、ZK 投票）都建立在这一层之上。不懂 TLS 握手就无法理解 VLESS+Reality；不懂 Ed25519 就无法理解 Nostr 身份。这是"先打地基、再起高楼"的一层。
 
 ### 密码学 (Cryptography) — AES / ECDH / Ed25519 / PQC
 
